@@ -1,0 +1,19 @@
+# Python
+backend/.venv/
+__pycache__/
+*.pyc
+
+# Environment files
+backend/.env
+backend/.env.example
+frontend/.env.local
+
+# Next.js
+frontend/node_modules/
+frontend/.next/
+
+# Claude
+.claude/
+
+# Mac
+.DS_Store
